@@ -6,9 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About City One Tours | Trusted Travel Experts Since 2012</title>
 
-   <!-- SEO Meta Tags -->
-  <meta name="description" content="Learn about City One Tours, a Dubai-based travel company offering visa services, holiday packages & customized trips. Trusted by global travelers.">
-  <meta name="keywords" content="City One Tours, about City One Tours, travel company Dubai, visa services Dubai, holiday packages Dubai, destination management company UAE">
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Learn about City One Tours, a Dubai-based travel company offering visa services, holiday packages & customized trips. Trusted by global travelers.">
+  <meta name="keywords"
+    content="City One Tours, about City One Tours, travel company Dubai, visa services Dubai, holiday packages Dubai, destination management company UAE">
 
   <link rel="stylesheet" href="./about.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
@@ -22,22 +24,251 @@
     gtag('js', new Date());
     gtag('config', 'G-7VYMPTPGB3');
   </script>
-<!-- Google Tag Manager -->
-<script>
-(function(w,d,s,l,i){w[l]=w[l]||[];
-w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});
-var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-j.async=true;
-j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-NDVPCZ9N');
-</script>
-<!-- End Google Tag Manager -->
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+      j.async = true;
+      j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-NDVPCZ9N');
+  </script>
+  <!-- End Google Tag Manager -->
 
-<meta charset="UTF-8">
- 
+  <meta charset="UTF-8">
+
+  <!-- ============================================= -->
+  <!-- SHE TRAVELS.life — sticky brand widget styles  -->
+  <!-- No external fonts loaded — the widget inherits -->
+  <!-- whatever font-family this page/about.css sets. -->
+  <!-- ============================================= -->
+  <style>
+    :root {
+      --st-plum: #4E1F2E;
+      /* deep plum – primary */
+      --st-rose: #C97C6D;
+      /* warm dusty rose – accent */
+      --st-sand: #EAC08B;
+      /* sandy gold – highlight */
+      --st-cream: #FBF1E7;
+      /* card background */
+      --st-ink: #2C1B22;
+      /* text on cream */
+    }
+
+    /* ---------- collapsed tab, fixed to the left edge ---------- */
+    #she-travels-widget {
+      position: fixed;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      z-index: 9999;
+      display: flex;
+      align-items: stretch;
+      font-family: inherit;
+    }
+
+    #she-travels-widget .st-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      padding: 18px 0;
+      background: linear-gradient(180deg, var(--st-plum) 0%, #6b2c40 100%);
+      color: #fff;
+      border-radius: 0 14px 14px 0;
+      cursor: pointer;
+      box-shadow: 2px 4px 18px rgba(78, 31, 46, 0.35);
+      border: none;
+      transition: width .25s ease, padding .25s ease;
+      font-family: inherit;
+    }
+
+    #she-travels-widget .st-tab:hover {
+      background: linear-gradient(180deg, #5c2637 0%, #7a3348 100%);
+    }
+
+    #she-travels-widget .st-tab .st-vertical-text {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 2px;
+      white-space: nowrap;
+    }
+
+    /* ---------- expanded card ---------- */
+    #she-travels-widget .st-card {
+      position: relative;
+      width: 0;
+      opacity: 0;
+      overflow: hidden;
+      background: var(--st-cream);
+      border-radius: 0 16px 16px 0;
+      box-shadow: 4px 6px 24px rgba(44, 27, 34, 0.25);
+      transition: width .35s ease, opacity .3s ease;
+      display: flex;
+      align-items: center;
+    }
+
+    #she-travels-widget.st-open .st-card {
+      width: 280px;
+      opacity: 1;
+    }
+
+    #she-travels-widget.st-open .st-tab {
+      border-radius: 0;
+    }
+
+    #she-travels-widget .st-card-inner {
+      padding: 26px 22px 22px;
+      min-width: 260px;
+      text-align: center;
+    }
+
+    /* logo image, sits inside the card above the copy */
+    #she-travels-widget .st-card-inner .st-logo {
+      width: 82px;
+      height: 82px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: var(--st-sand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 0 0 3px rgba(78, 31, 46, 0.12);
+      animation: st-pulse 2.6s ease-in-out infinite;
+      font-family: inherit;
+      font-weight: 600;
+      color: var(--st-plum);
+      font-size: 14px;
+    }
+
+    #she-travels-widget .st-card-inner .st-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @keyframes st-pulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 3px rgba(78, 31, 46, 0.12), 0 0 0 0 rgba(227, 176, 140, 0.55);
+      }
+
+      50% {
+        box-shadow: 0 0 0 3px rgba(78, 31, 46, 0.12), 0 0 0 8px rgba(227, 176, 140, 0);
+      }
+    }
+
+    #she-travels-widget .st-card-inner .st-eyebrow {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--st-rose);
+      font-weight: 600;
+      margin: 0 0 6px;
+    }
+
+    #she-travels-widget .st-card-inner h3 {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 22px;
+      line-height: 1.15;
+      color: var(--st-plum);
+      margin: 0 0 4px;
+    }
+
+    #she-travels-widget .st-card-inner .st-tagline {
+      font-size: 13px;
+      color: var(--st-ink);
+      opacity: .8;
+      margin: 0 0 16px;
+    }
+
+    #she-travels-widget .st-card-inner a.st-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--st-plum);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: .5px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      transition: background .2s ease, transform .2s ease;
+    }
+
+    #she-travels-widget .st-card-inner a.st-cta:hover {
+      background: var(--st-rose);
+      transform: translateX(3px);
+    }
+
+    #she-travels-widget .st-close {
+      position: absolute;
+      top: 6px;
+      right: 10px;
+      background: none;
+      border: none;
+      color: var(--st-plum);
+      font-size: 16px;
+      cursor: pointer;
+      opacity: .55;
+    }
+
+    #she-travels-widget .st-close:hover {
+      opacity: 1;
+    }
+
+    @media (max-width: 640px) {
+      #she-travels-widget .st-tab {
+        width: 40px;
+        padding: 14px 0;
+      }
+
+      #she-travels-widget.st-open .st-card {
+        width: 220px;
+      }
+
+      #she-travels-widget .st-card-inner {
+        padding: 22px 16px 18px;
+        min-width: 190px;
+      }
+
+      #she-travels-widget .st-card-inner h3 {
+        font-size: 19px;
+      }
+
+      #she-travels-widget .st-card-inner .st-logo {
+        width: 44px;
+        height: 44px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #she-travels-widget .st-logo {
+        animation: none;
+      }
+
+      #she-travels-widget .st-card,
+      #she-travels-widget .st-tab {
+        transition: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -221,6 +452,27 @@ f.parentNode.insertBefore(j,f);
   <a href="https://wa.me/97143922959" class="whatsapp-float" target="_blank">
     <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" loading="lazy" />
   </a>
+  <!-- <div id="she-travels-widget">
+    <button class="st-tab" id="stTabToggle" aria-expanded="false" aria-controls="stCard">
+      <span class="st-vertical-text">SHE TRAVELS.life</span>
+    </button>
+
+    <div class="st-card" id="stCard">
+      <button class="st-close" id="stClose" aria-label="Close">✕</button>
+      <div class="st-card-inner">
+        <span class="st-logo">
+          <img src="images/SheTravels-Circle-Avatar copy.png" alt="SHE TRAVELS.life logo" loading="lazy"
+            onerror="this.style.display='none'; this.parentElement.textContent='ST';">
+        </span>
+        <p class="st-eyebrow">New from City One</p>
+        <h3>SHE TRAVELS.life</h3>
+        <p class="st-tagline">A Journey to Yourself</p>
+        <a class="st-cta" href="https://shetravels.life" target="_blank" rel="noopener">
+          Explore the site <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div> -->
 
   <button id="backToTop">↑</button>
 
@@ -524,7 +776,7 @@ f.parentNode.insertBefore(j,f);
           <h2 style="font-size: 18px; padding-bottom: 15px;" class="font-awesome">
             City One Tourism and Travel</h2>
           <!-- <p>Address: Shop S-006, Saeed Mohammed Saeed
-Murooshed AImheiri Building 307, Oud Metha, Dubai - U.A.E</p> -->
+Murooshed AImheiri Building 307, Oud Metha, Dubai - U.A.E</p> -->
         </div>
 
 
@@ -537,7 +789,7 @@ Murooshed AImheiri Building 307, Oud Metha, Dubai - U.A.E</p> -->
             <li><a href="../themes.html">Themes</a></li>
             <li><a href="../contact.html">Contact</a></li>
             <li><a href="../privacy-terms.html">Privacy & Terms</a></li>
-<li><a href="https://cityonetours.com/blog/uae-visa-fees-2026/">Blog</a></li>
+            <li><a href="https://cityonetours.com/blog/uae-visa-fees-2026/">Blog</a></li>
           </ul>
         </div>
 
@@ -557,7 +809,7 @@ Murooshed AImheiri Building 307, Oud Metha, Dubai - U.A.E</p> -->
           <h5 class="footer-title">Contact</h5>
           <ul class="footer-Contact">
             <li><i class="fas fa-home"></i>Shop S-006, Saeed Mohammed Saeed
-              Murooshed AImheiri Building 307, Oud Metha, Dubai - U.A.E</li>
+              Murooshed AImheiri Building 307, Oud Metha, Dubai - U.A.E</li>
             <li><i class="fas fa-envelope"></i> info@cityonetours.com</li>
             <li><i class="fas fa-phone"></i>+971 4 392 2959</li>
           </ul>
@@ -572,24 +824,75 @@ Murooshed AImheiri Building 307, Oud Metha, Dubai - U.A.E</p> -->
 
   <script src="about.js"></script>
 
-<!-- Google Tag Manager (noscript) -->
-<noscript>
-<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDVPCZ9N"
-height="0" width="0" style="display:none;visibility:hidden"></iframe>
-</noscript>
-<!-- End Google Tag Manager (noscript) -->
- <script>
-window.$zoho = window.$zoho || {};
-$zoho.salesiq = $zoho.salesiq || {
-    ready: function(){}
-}
-</script>
+  <!-- ============================================= -->
+  <!-- SHE TRAVELS.life — sticky brand widget script  -->
+  <!-- ============================================= -->
+  <script>
+    (function () {
+      var widget = document.getElementById('she-travels-widget');
+      var toggle = document.getElementById('stTabToggle');
+      var closeBt = document.getElementById('stClose');
 
-<script
-    id="zsiqscript"
+      if (!widget || !toggle) return;
+
+      function openWidget() {
+        widget.classList.add('st-open');
+        toggle.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeWidget() {
+        widget.classList.remove('st-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+
+      function toggleWidget(e) {
+        e.stopPropagation();
+        widget.classList.contains('st-open') ? closeWidget() : openWidget();
+      }
+
+      // Desktop: open on hover, close when the mouse leaves
+      widget.addEventListener('mouseenter', openWidget);
+      widget.addEventListener('mouseleave', closeWidget);
+
+      // Touch / click: tap the tab to open, tap ✕ to close
+      toggle.addEventListener('click', toggleWidget);
+      if (closeBt) {
+        closeBt.addEventListener('click', function (e) {
+          e.stopPropagation();
+          closeWidget();
+        });
+      }
+
+      // Tapping anywhere else on the page closes it
+      document.addEventListener('click', function (e) {
+        if (!widget.contains(e.target)) closeWidget();
+      });
+
+      // Auto-peek once on load so first-time visitors notice it
+      window.addEventListener('load', function () {
+        setTimeout(openWidget, 900);
+        setTimeout(closeWidget, 3600);
+      });
+    })();
+  </script>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDVPCZ9N" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <script>
+    window.$zoho = window.$zoho || {};
+    $zoho.salesiq = $zoho.salesiq || {
+      ready: function () { }
+    }
+  </script>
+
+  <script id="zsiqscript"
     src="https://salesiq.zohopublic.com/widget?wc=siq580f54db522f20be6af1333fba895dad603c455fd59d7cd5e7f435097ca3197caaa490a6b350f99487a50ebfeead53e5"
     defer>
-</script> 
+    </script>
 </body>
 
 </html>
